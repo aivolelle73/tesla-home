@@ -4,9 +4,13 @@ Tesla Home is a personal web dashboard designed primarily for the browser in a
 2023 Tesla Model Y. The first version is a lightweight static website built with
 HTML, CSS, and vanilla JavaScript, and can be deployed directly to GitHub Pages.
 
-The dashboard itself has not been implemented yet. This repository currently
-contains the initial project structure and a minimal page confirming that the
-site is running.
+V1 is a compact, touch-friendly launcher for:
+
+- Waze, Google Maps, and A Better Routeplanner navigation
+- Laadmiskaart and PlugShare charging maps
+- Yr weather and ERR news
+
+The header displays the browser's current local time in 24-hour format.
 
 ## Run locally
 
@@ -36,3 +40,6 @@ AGENTS.md               Development instructions
 
 The project is compatible with GitHub Pages. Publish the repository root as the
 Pages source; no build command or generated output directory is needed.
+
+Service URLs and card configuration are maintained in `js/app.js`. The site has
+no external JavaScript, fonts, analytics, cookies, backend, or build step.

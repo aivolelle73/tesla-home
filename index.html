@@ -3,14 +3,23 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0d10">
+    <meta name="description" content="A touch-friendly home dashboard for the Tesla browser.">
     <title>Tesla Home</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <main>
-      <h1>Tesla Home</h1>
-      <p>Tesla Home is running.</p>
-    </main>
+    <div class="app-shell">
+      <header class="app-header">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <h1>Tesla Home</h1>
+        </div>
+        <time class="clock" id="clock" aria-label="Current local time">--:--</time>
+      </header>
+
+      <main class="dashboard" id="dashboard" aria-label="Services"></main>
+    </div>
 
     <script src="js/app.js"></script>
   </body>
