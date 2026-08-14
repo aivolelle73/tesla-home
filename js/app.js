@@ -43,6 +43,13 @@ const dashboardGroups = [
         url: "https://www.plugshare.com/",
         icon: "assets/icons/plugshare.svg",
         tint: "#26324b"
+      },
+      {
+        name: "Elektrkell",
+        detail: "Electricity prices",
+        url: "https://elektrikell.ee/",
+        icon: "assets/icons/elektrkell.svg",
+        tint: "#25381f"
       }
     ]
   },
